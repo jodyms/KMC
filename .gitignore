@@ -1,0 +1,39 @@
+# Compiled files
+*.ex5
+*.ex4
+
+# MetaEditor temporary files
+*.mqh~
+*.mq5~
+*.mq4~
+
+# Log files
+*.log
+*.txt
+
+# Cache files
+*.cache
+*.dat
+
+# Editor backup files
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Configuration files with sensitive data
+config.ini
+settings.ini
